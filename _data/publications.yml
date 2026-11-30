@@ -19,6 +19,7 @@
   poster: "assets/media/memjev_method.jpg"
   url: "https://memjev.github.io/"
   links:
+    - { name: Paper,   url: "https://arxiv.org/abs/2611.35688" }
     - { name: Project, url: "https://memjev.github.io/" }
 
 - title: "Don't Throw Away the Tail: Action Upcycling for Policy Acceleration"
