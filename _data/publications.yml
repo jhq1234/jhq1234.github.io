@@ -10,8 +10,7 @@
 
 - title: "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory"
   selected: 1
-  authors: "Jangho Park, Beomsu Kim, Gihyun Kwon†, Jong Chul Ye†"
-  note: "† Co-corresponding authors"
+  authors: "Jangho Park, Beomsu Kim, Gihyun Kwon, Jong Chul Ye"
   venue: "arXiv preprint, 2026."
   thumb: ""
   label: "MemJev"
