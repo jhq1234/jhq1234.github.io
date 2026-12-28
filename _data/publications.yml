@@ -37,7 +37,7 @@
 
 - title: "FastOPD: On-Policy Distillation for Lightweight VLA Deployment"
   authors: "Yoojin Oh, Jeongsol Kim, Yeonwoo Seo, Jangho Park, Seonghyun Jin, Sunwoo Park, Youngmin Kim, Youngjun Jun, Kyumin Choi, Jong Chul Ye"
-  venue: "arXiv preprint, 2026."
+  venue: "International Conference on Learning Representations (ICLR), 2027."
   thumb: "assets/img/thumb/fastopd_method.jpg"
   label: "FastOPD"
   url: "https://fastopd.github.io/"
@@ -47,7 +47,7 @@
 
 - title: "DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies"
   authors: "Youngjun Jun, Kyumin Choi, Youngmin Kim, Seonghyun Jin, Sunwoo Park, Jangho Park, Jong Chul Ye"
-  venue: "arXiv preprint, 2026."
+  venue: "International Conference on Learning Representations (ICLR), 2027."
   thumb: "assets/img/thumb/driftopd_fig1b.jpg"
   label: "DriftOPD"
   url: "https://yj-jun.github.io/DriftOPD/"
@@ -57,7 +57,7 @@
 
 - title: "Adjoint Guidance Flow: Amortized Critic Guidance for VLA Policies"
   authors: "Jeongsol Kim, Youngjun Jun, Kyumin Choi, Youngmin Kim, Seonghyun Jin, Sunwoo Park, Jangho Park, Kwanyoung Kim, Jong Chul Ye"
-  venue: "arXiv preprint, 2026."
+  venue: "International Conference on Learning Representations (ICLR), 2027."
   thumb: "assets/img/thumb/agf.jpg"
   label: "AGF"
   url: "https://arxiv.org/abs/2609.34944"
@@ -66,7 +66,7 @@
 
 - title: "Dynamic Manipulation with World-Action Models via Counterfactual Planning"
   authors: "Sunwoo Park, Wonbin Lee, Seonghyun Jin, Youngmin Kim, Jangho Park, Jong Chul Ye"
-  venue: "arXiv preprint, 2026."
+  venue: "International Conference on Learning Representations (ICLR), 2027."
   thumb: ""
   label: "DPP"
   video: "assets/media/dpp_fastwam_4x.mp4"
