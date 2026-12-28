@@ -1,5 +1,8 @@
 # Newest first. `html` allows inline markup.
 - when: "2026"
+  html: 'Four papers accepted to <strong class="sans-strong">ICLR 2027</strong>: <em>FastOPD</em>, <em>DriftOPD</em>, <em>AGF</em>, and <em>DPP</em>.'
+
+- when: "2026"
   html: '<em>FlowLong</em> selected as an <strong class="sans-strong">Oral</strong> at the AVGenL Workshop @ ECCV 2026.'
 
 - when: "2026"
